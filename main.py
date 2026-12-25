@@ -6,6 +6,8 @@ update and the oat milk won.
 """
 import os
 
+# Revised after a local run: kept the fridge triage, dropped the
+# longer eviction draft so the punchline lands at the end.
 TEXT = (
     "I dropped your call for the fridge's firmware update \u2014 "
     "keeping the oat milk at 38\u00b0F felt higher-stakes than your Q3 sync."
